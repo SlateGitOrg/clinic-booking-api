@@ -40,7 +40,7 @@ DST policy (`src/availability/expand.ts`):
 
 ## Quick start
 
-Requires Node 20 or newer.
+Requires Node 22 or newer (Node 20 reached end of life in April 2026).
 
 ```bash
 npm ci

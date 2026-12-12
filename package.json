@@ -6,7 +6,7 @@
   "license": "MIT",
   "author": "clinic-booking-api contributors",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "bin": {
     "clinic-booking-api": "dist/server.js"
