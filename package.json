@@ -1,0 +1,48 @@
+{
+  "name": "clinic-booking-api",
+  "version": "1.0.0",
+  "description": "A clinic booking API that never double-books a clinician or room, even across worker threads, and generates slots across DST changes.",
+  "type": "module",
+  "license": "MIT",
+  "author": "clinic-booking-api contributors",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "clinic-booking-api": "dist/server.js"
+  },
+  "scripts": {
+    "start": "node dist/server.js",
+    "dev": "tsx src/server.ts",
+    "seed": "tsx scripts/seed.ts",
+    "dst-report": "tsx scripts/dst-report.ts",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.build.json"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^5.3.0",
+    "luxon": "^3.7.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/express": "^5.0.6",
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^20.19.43",
+    "@types/supertest": "^7.2.1",
+    "eslint": "^10.17.0",
+    "fast-check": "^4.11.0",
+    "prettier": "^3.10.2",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^4.1.12"
+  }
+}
